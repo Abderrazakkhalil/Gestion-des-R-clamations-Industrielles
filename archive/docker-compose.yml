@@ -1,0 +1,67 @@
+# Industrial Claims Intelligence Platform
+# Docker Compose Orchestration
+
+version: "3.9"
+
+services:
+  # FastAPI Backend Service
+  api:
+    build:
+      context: ./apps/api
+      dockerfile: Dockerfile
+    container_name: claims-api
+    ports:
+      - "8000:8000"
+    environment:
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      - DEBUG=false
+      - MODEL_PATH=model_store
+      - DATA_LAKE_PATH=/data_lake
+      - RAW_IMAGES_PATH=/data_lake/raw_images
+      - YOLO_LABELS_PATH=/data_lake/yolo_labels
+      - CORS_ORIGINS=["http://localhost:3000", "http://web:3000"]
+    volumes:
+      - ./data_lake:/data_lake
+      - ./apps/api/model_store:/app/model_store:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+        reservations:
+          memory: 2G
+
+  # Next.js Frontend Service
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    container_name: claims-web
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+      - NODE_ENV=production
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+
+volumes:
+  data_lake:
+    driver: local
+
+networks:
+  default:
+    name: claims-network

@@ -1,0 +1,39 @@
+================================================================================
+RAPPORT D'ÉVALUATION DU MODÈLE CAMEMBERT - CLASSIFICATION DE RÉCLAMATIONS
+================================================================================
+
+MÉTRIQUES GLOBALES
+--------------------------------------------------------------------------------
+Accuracy:         0.9399
+Precision (macro): 0.8128
+Recall (macro):    0.8036
+F1-Score (macro):  0.8062
+
+RAPPORT DÉTAILLÉ PAR CLASSE
+--------------------------------------------------------------------------------
+                precision    recall  f1-score   support
+
+   Maintenance       0.98      0.95      0.97       145
+      QualitÃ©       0.00      0.00      0.00         0
+            IT       0.98      1.00      0.99        86
+    Logistique       0.97      0.80      0.88        95
+           SAV       0.94      0.94      0.94        83
+           HSE       0.84      0.98      0.90        81
+Classification       0.98      0.96      0.97       192
+
+      accuracy                           0.94       682
+     macro avg       0.81      0.80      0.81       682
+  weighted avg       0.96      0.94      0.95       682
+
+STATISTIQUES DE CONFIANCE
+--------------------------------------------------------------------------------
+Confiance moyenne (toutes):     0.2253
+Confiance moyenne (correctes):  0.2287
+Confiance moyenne (incorrectes): 0.1726
+Écart-type confiance:           0.0411
+
+ANALYSE DES ERREURS
+--------------------------------------------------------------------------------
+Nombre total de prédictions:  682
+Prédictions correctes:        641 (93.99%)
+Prédictions incorrectes:      41 (6.01%)

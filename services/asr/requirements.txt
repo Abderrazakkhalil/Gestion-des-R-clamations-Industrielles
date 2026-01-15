@@ -1,0 +1,19 @@
+# Core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+
+# ASR Engine
+faster-whisper==1.0.3
+# PyTorch (CPU version by default)
+torch>=2.0.0
+torchaudio>=2.0.0
+# Audio processing (pre-built wheel for Windows)
+av>=11.0.0; platform_system != "Windows"
+av==13.1.0; platform_system == "Windows"
+
+# Optional: GPU support (uncomment if needed)
+# torch==2.1.0
+# nvidia-cublas-cu12==12.1.3.1
+# nvidia-cudnn-cu12==8.9.2.26

@@ -1,0 +1,61 @@
+# FastAPI Backend Requirements
+# Industrial Claims Intelligence Platform
+
+# Core Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Pydantic V2 for validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.0
+
+# ML / Inference
+torch>=2.0.0
+transformers>=4.36.0
+onnxruntime>=1.16.0
+sentencepiece>=0.1.99
+
+# Document Extraction (Fast Multi-Format)
+# OCR - Use Tesseract (faster than EasyOCR)
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# PDF Text Extraction
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# Word Document Extraction
+python-docx>=1.0.0
+
+# Excel Spreadsheet Extraction
+openpyxl>=3.1.0
+
+# Fallback OCR (slower, only if Tesseract unavailable)
+easyocr>=1.7.0
+
+# ASR (Automatic Speech Recognition)
+faster-whisper>=1.0.0
+
+# HTTP Client (for SLA AI Service / Groq)
+httpx>=0.25.0
+
+# Async File I/O
+aiofiles>=23.2.1
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# CORS
+starlette>=0.35.0
+
+# Logging
+structlog>=24.1.0
+
+# Optional: GPU support (uncomment if CUDA available)
+# torch+cu118

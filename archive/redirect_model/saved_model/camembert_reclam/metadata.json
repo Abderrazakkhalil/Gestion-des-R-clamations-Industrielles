@@ -1,0 +1,34 @@
+{
+  "model_name": "camembert-base",
+  "num_classes": 7,
+  "classes": [
+    "Maintenance",
+    "Qualité",
+    "IT",
+    "Logistique",
+    "SAV",
+    "HSE",
+    "Classification"
+  ],
+  "label2id": {
+    "Maintenance": 0,
+    "Qualité": 1,
+    "IT": 2,
+    "Logistique": 3,
+    "SAV": 4,
+    "HSE": 5,
+    "Classification": 6
+  },
+  "id2label": {
+    "0": "Maintenance",
+    "1": "Qualité",
+    "2": "IT",
+    "3": "Logistique",
+    "4": "SAV",
+    "5": "HSE",
+    "6": "Classification"
+  },
+  "max_length": 256,
+  "test_accuracy": 0.9426229508196722,
+  "test_f1_macro": 0.933747480589586
+}

@@ -1,0 +1,9 @@
+{
+  "submission_id": "SUB-11268584",
+  "description": "Les courroies d'entraînement du moteur principal sont dans un état de dégradation sévère. Le caoutchouc est craquelé et la structure textile est à nu et s'effiloche, créant des lambeaux qui pendent. Il y a un risque imminent de rupture totale des courroies, ce qui entraînerait l'arrêt immédiat de la production sur cette ligne. De plus, les débris de courroie s'accumulent sous le carter, et une courroie qui claque présente un danger physique pour le personnel à proximité",
+  "predicted_category": "Maintenance",
+  "confidence": 0.191208,
+  "claimant_id": "claimant-001",
+  "claimant_name": "Jean Dupont",
+  "was_transcribed": false
+}

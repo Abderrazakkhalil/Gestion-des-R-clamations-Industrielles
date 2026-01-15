@@ -1,0 +1,6 @@
+{
+  "description": "emande d'intervention corrective - Convoyeur Ligne 2 (Moteur M-204)\n\nBonjour,\n\nJe souhaite signaler un dysfonctionnement mécanique sur le moteur d'entrainement du convoyeur principal de la Ligne 2.\n\nDepuis ce matin, nous constatons :\n\nUn bruit de frottement métallique anormal lors de la mise en route.\n\nDes vibrations excessives au niveau du carter de protection.\n\nLa courroie de transmission semble effilochée et détendue.\n\nPour éviter un arrêt complet de la chaîne de production, une intervention de maintenance préventive est nécessaire pour remplacer la courroie et vérifier les roulements du moteur.\n\nMerci de planifier cela lors de la prochaine pause d'équipe.\n\nCordialement, Opérateur Ligne 2.",
+  "timestamp": "2025-12-12T12:03:21.779Z",
+  "predicted_category": "Maintenance",
+  "predicted_confidence": 0.220754
+}

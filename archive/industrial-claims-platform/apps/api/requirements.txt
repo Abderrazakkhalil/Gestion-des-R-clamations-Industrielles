@@ -1,0 +1,34 @@
+# FastAPI Backend Requirements
+# Industrial Claims Intelligence Platform
+
+# Core Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Pydantic V2 for validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# ML / Inference
+torch>=2.0.0
+transformers>=4.36.0
+onnxruntime>=1.16.0
+
+# ASR (Automatic Speech Recognition)
+faster-whisper>=1.0.0
+
+# Async File I/O
+aiofiles>=23.2.1
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# CORS
+starlette>=0.35.0
+
+# Logging
+structlog>=24.1.0
+
+# Optional: GPU support (uncomment if CUDA available)
+# torch+cu118

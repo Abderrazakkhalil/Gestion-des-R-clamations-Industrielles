@@ -1,0 +1,11 @@
+{
+  "/admin/dashboard/page": "app/admin/dashboard/page.js",
+  "/admin/data-management/page": "app/admin/data-management/page.js",
+  "/admin/datasets/page": "app/admin/datasets/page.js",
+  "/admin/feedback/page": "app/admin/feedback/page.js",
+  "/admin/visual-classes/page": "app/admin/visual-classes/page.js",
+  "/claims/new/page": "app/claims/new/page.js",
+  "/login/page": "app/login/page.js",
+  "/operator/claims/page": "app/operator/claims/page.js",
+  "/page": "app/page.js"
+}

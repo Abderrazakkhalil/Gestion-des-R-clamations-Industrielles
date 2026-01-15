@@ -1,0 +1,28 @@
+# Dépendances principales pour le fine-tuning de CamemBERT
+transformers>=4.30.0
+torch>=2.0.0
+datasets>=2.12.0
+tokenizers>=0.13.3
+sentencepiece>=0.1.99  # Obligatoire pour CamembertTokenizer
+protobuf>=3.20.0       # Nécessaire pour SentencePiece
+accelerate>=0.26.0     # Nécessaire pour Trainer
+
+# Traitement de données
+pandas>=1.5.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Outils supplémentaires
+tqdm>=4.65.0
+
+# Export ONNX (optionnel)
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# Accélération GPU (optionnel, selon votre matériel)
+# torch+cu118 pour CUDA 11.8
+# Installer via: pip install torch --index-url https://download.pytorch.org/whl/cu118

@@ -1,0 +1,28 @@
+# Production ONNX Inference Requirements
+# Install: pip install -r requirements_onnx.txt
+
+# FastAPI & Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# ONNX Runtime (choose one)
+onnxruntime>=1.15.0        # CPU inference (lightweight, portable)
+# onnxruntime-gpu>=1.15.0  # GPU inference (CUDA 11.8, faster)
+
+# Transformers & Tokenizer
+transformers>=4.30.0
+tokenizers>=0.13.3
+sentencepiece>=0.1.99
+
+# Data Processing
+numpy>=1.24.0
+
+# Optional for monitoring
+python-multipart>=0.0.6
+prometheus-client>=0.18.0
+
+# Development/Testing (optional)
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+# locust>=2.15.0  # For load testing

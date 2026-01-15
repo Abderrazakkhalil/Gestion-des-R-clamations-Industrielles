@@ -1,0 +1,9 @@
+{
+  "submission_id": "SUB-08323EC0",
+  "description": "Objet : Écran IHM (Interface Homme-Machine) reçu cassé à la livraison.\r\n\r\nDescription du problème :\r\n\r\n\"Lors du déballage de la commande N° CMD-998 pour le remplacement de l'écran de contrôle de la ligne 2, nous avons constaté que la vitre tactile de l'IHM est fissurée sur toute la diagonale. L'emballage extérieur présentait un choc visible sur le coin inférieur droit. L'appareil n'a pas été mis sous tension par mesure de sécurité, mais il est inutilisable en l'état.\"\r\n\r\nAction demandée :\r\n\r\nOuverture d'un dossier de litige transporteur.\r\n\r\nRetour de la pièce défectueuse (RMA).\r\n\r\nExpédition urgente d'un nouvel écran de remplacement sous garantie.",
+  "predicted_category": "SAV",
+  "confidence": 0.183247,
+  "claimant_id": "claimant-001",
+  "claimant_name": "Jean Dupont",
+  "was_transcribed": false
+}
